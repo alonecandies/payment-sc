@@ -11,7 +11,6 @@
     "deploy": "hardhat run scripts/deploy.ts --network",
     "verify": "hardhat verify --network"
   },
-  "dependencies": {},
   "devDependencies": {
     "@nomicfoundation/hardhat-chai-matchers": "^2.0.1",
     "@nomicfoundation/hardhat-ethers": "^3.0.4",
@@ -31,6 +30,7 @@
     "ethers": "^6.6.4",
     "hardhat": "^2.16.1",
     "hardhat-gas-reporter": "^1.0.9",
+    "solc": "^0.8.19",
     "solidity-coverage": "^0.8.4",
     "ts-node": ">=8.0.0",
     "typechain": "^8.2.0",
